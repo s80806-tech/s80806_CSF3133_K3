@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <title>Campus Bakery Online Order</title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <!-- 1. HEADER SECTION -->
+    <div id="header">
+        <h1>CampusBake&reg;
+            <span>Freshly Baked, Happily Served!</span>
+        </h1>
+    </div>
+
+    <!-- 2. NAVIGATION SECTION -->
+    <div id="nav">
+        <a href="#header">Home</a> |
+        <a href="#content">Order Now</a> |
+        <a href="#sidebar">Price List</a> |
+        <a href="#footer">Contact Us</a>
+    </div>
+
+    <!-- 3. CONTENT SECTION -->
+    <div id="content">
+
+        <h2>Welcome to CampusBake!</h2>
+
+        <p>
+            Welcome to <strong>CampusBake</strong>,
+            your favourite campus bakery!
+            We offer <em>fresh and delicious</em> cupcakes
+            and cakes every day.
+            <span>Enjoy our freshly baked products!</span>
+            Visit our <a href="#sidebar">price list</a>
+            to see our products.
+        </p>
+
+        <h2>Our Products</h2>
+
+        <ul>
+            <li>Chocolate Cupcakes</li>
+            <li>Vanilla Cupcakes</li>
+            <li>Strawberry Cake Slices</li>
+            <li>Cheese Cake Slices</li>
+        </ul>
+
+        <!-- 4. ORDER FORM SECTION -->
+        <div>
+            <h2>Online Order Form</h2>
+
+            <form oninput="total.value = (Number(cupcakes.value)*3 + Number(slices.value)*5).toFixed(2)">
+
+                <label for="customer">Customer Name:</label><br>
+                <input type="text"
+                       id="customer"
+                       name="customer"
+                       placeholder="Enter your name"
+                       required
+                       autofocus>
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+                <br><br>
+
+                <label for="date">Pick-up Date:</label><br>
+                <input type="date"
+                       id="date"
+                       name="date">
+                <br><br>
+
+                <label for="time">Pick-up Time:</label><br>
+                <input type="time"
+                       id="time"
+                       name="time">
+                <br><br>
+
+                <label for="flavour">Choose Flavour:</label><br>
+                <input type="text"
+                       id="flavour"
+                       name="flavour"
+                       list="flavours"
+                       placeholder="Select flavour">
+
+                <datalist id="flavours">
+                    <option value="Chocolate">
+                    <option value="Vanilla">
+                    <option value="Strawberry">
+                    <option value="Blueberry">
+                    <option value="Red Velvet">
+                </datalist>
+                <br><br>
+
+                <label for="icing">Icing Colour:</label><br>
+                <input type="color"
+                       id="icing"
+                       name="icing">
+                <br><br>
+
+                <label for="sweetness">Sweetness Level:</label><br>
+                <input type="range"
+                       id="sweetness"
+                       name="sweetness"
+                       min="1"
+                       max="5"
+                       step="1">
+                <br><br>
+
+                <!-- 5. PRICE CALCULATOR -->
+                <h2>Price Calculator</h2>
+
+                <label for="cupcakes">
+                    Cupcakes (RM 3.00 each):
+                </label><br>
+
+                <input type="number"
+                       id="cupcakes"
+                       name="cupcakes"
+                       min="0"
+                       value="0">
+                <br><br>
+
+                <label for="slices">
+                    Cake Slices (RM 5.00 each):
+                </label><br>
+
+                <input type="number"
+                       id="slices"
+                       name="slices"
+                       min="0"
+                       value="0">
+                <br><br>
+
+                <p>
+                    Total Price: RM
+                    <output name="total"
+                            for="cupcakes slices">0.00</output>
+                </p>
+
+                <br>
+
+                <!-- 6. SUBMIT BUTTON -->
+                <input type="submit" value="Submit Order">
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- 7. SIDEBAR SECTION -->
+    <div id="sidebar">
+
+        <h2>Price List</h2>
+
+        <ul>
+            <li>Chocolate Cupcake - RM 3.00</li>
+            <li>Vanilla Cupcake - RM 3.00</li>
+            <li>Strawberry Cake Slice - RM 5.00</li>
+            <li>Cheese Cake Slice - RM 5.00</li>
+        </ul>
+
+        <p>Orders &gt; 10 pieces get a free drink!</p>
+
+    </div>
+
+    <!-- 8. FOOTER SECTION -->
+    <div id="footer">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: campusbakery@gmail.com</p>
+        <p>Phone: 012-3456789</p>
+        <p>Address: Campus Bakery, Student Centre</p>
+
+        <p>
+            &copy; 2026 CampusBake&reg;.
+            All rights reserved.
+        </p>
+
+        <p>Price displayed in RM&nbsp;(Malaysian Ringgit).</p>
+
+    </div>
+
+    <!-- 9. TESTING OBSERVATIONS -->
+
+    <!--
+    Testing Observation:
+
+    1. When clicking Submit with all required fields empty,
+       the browser displays a validation message asking
+       the user to fill in the required fields.
+
+    2. When entering "myemail" in the email field and
+       clicking Submit, the browser displays an error
+       message because the email format is invalid.
+
+    3. The form cannot be submitted until all required
+       fields contain valid information.
+    -->
+
+</body>
+</html>
