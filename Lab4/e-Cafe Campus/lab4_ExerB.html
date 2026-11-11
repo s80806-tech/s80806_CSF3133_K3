@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Cafe Campus</title>
+
+    <link rel="stylesheet" type="text/css" href="cafe.css">
+</head>
+
+<body>
+
+<!--
+Errors found and corrected:
+1. Incorrect DOCTYPE declaration.
+2. Missing viewport meta tag.
+3. Incorrect CSS list-style value: no changed to none.
+4. Incorrect CSS comment syntax.
+5. Incorrect text-decoration value: overlined changed to overline.
+6. Missing colon in paragraph color property.
+7. Incorrect background colour code: FDEBDO changed to FDEBD0.
+8. Missing closing braces in CSS rules.
+9. Incorrect selector: highlight changed to .highlight.
+10. Incorrect navigation link: menu changed to #menu.
+11. Incorrect class selector: intro changed to .intro.
+12. Incorrect closing paragraph tag.
+13. Duplicate article IDs changed to class="item".
+14. Video missing controls attribute.
+15. Incorrect video height attribute syntax.
+16. Incorrect video MIME type: mp4 changed to video/mp4.
+17. Missing figure and figcaption.
+18. Missing feedback form and navigation link.
+19. Missing footer address and email link.
+-->
+
+<!-- Header Section -->
+<header>
+    <h1>e-Cafe Campus</h1>
+    <p>Enjoy Fresh Food and Drinks on Campus</p>
+</header>
+
+<!-- Navigation Bar -->
+<nav>
+    <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Menu Section -->
+<section id="menu">
+    <h2>Today's Menu</h2>
+
+    <p class="intro">
+        Freshly brewed coffee and local delights every day.
+    </p>
+
+    <article class="item">
+        <h3>Kopi Tarik</h3>
+        <p>
+            <span class="old-price">RM 4.50</span>
+            <span class="highlight">RM 3.50</span>
+        </p>
+    </article>
+
+    <article class="item">
+        <h3>Nasi Lemak</h3>
+        <p>
+            <span class="old-price">RM 6.00</span>
+            <span class="highlight">RM 5.00</span>
+        </p>
+    </article>
+</section>
+
+<!-- Video Section -->
+<section id="video">
+    <h2>Watch Our Story</h2>
+
+    <figure>
+        <video controls width="400">
+            <source src="cafe.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <figcaption>
+            Discover our delicious food and drinks at e-Cafe Campus.
+        </figcaption>
+    </figure>
+</section>
+
+<!-- Feedback Section -->
+<section id="feedback">
+    <h2>Customer Feedback</h2>
+
+    <form class="feedback-form">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <p>Visit Type:</p>
+
+        <input type="radio" id="dinein" name="visit" value="Dine-in">
+        <label for="dinein">Dine-in</label>
+
+        <input type="radio" id="takeaway" name="visit" value="Take-away">
+        <label for="takeaway">Take-away</label>
+
+        <p>Favourite Items:</p>
+
+        <input type="checkbox" id="coffee" name="favourite" value="Coffee">
+        <label for="coffee">Coffee</label>
+
+        <input type="checkbox" id="nasilemak" name="favourite" value="Nasi Lemak">
+        <label for="nasilemak">Nasi Lemak</label>
+
+        <input type="checkbox" id="tea" name="favourite" value="Tea">
+        <label for="tea">Tea</label>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</section>
+
+<!-- Footer Section -->
+<footer id="contact">
+    <p>&copy; 2026 e-Cafe Campus. All Rights Reserved.</p>
+
+    <address>
+        Contact us:
+        <a href="mailto:ecafecampus@gmail.com">
+            ecafecampus@gmail.com
+        </a>
+    </address>
+</footer>
+
+</body>
+</html>

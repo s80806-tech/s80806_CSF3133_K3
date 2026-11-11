@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Terengganu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Visit Terengganu</h1>
+        <p>Discover the Beauty of Terengganu</p>
+    </header>
+
+<!-- Navigation Bar -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#trip">Trip</a></li>
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <h2>Welcome to Terengganu</h2>
+    <p>Explore beautiful islands, beaches and culture in Terengganu!</p>
+</section>
+
+<!-- Destinations Section -->
+<section id="destinations">
+    <h2>Our Destinations</h2>
+
+    <article class="card">
+        <h3>Pulau Redang</h3>
+        <p>Enjoy beautiful beaches and clear blue water.</p>
+        <p>
+            <span class="old-price">RM 299</span>
+            <span class="price">RM 199</span>
+        </p>
+    </article>
+
+    <article class="card">
+        <h3>Pulau Perhentian</h3>
+        <p>Discover amazing marine life and enjoy snorkelling.</p>
+        <p>
+            <span class="old-price">RM 350</span>
+            <span class="price">RM 250</span>
+        </p>
+    </article>
+
+    <article class="card">
+        <h3>Masjid Kristal</h3>
+        <p>Visit one of the famous landmarks in Kuala Terengganu.</p>
+        <p>
+            <span class="old-price">RM 150</span>
+            <span class="price">RM 99</span>
+        </p>
+    </article>
+
+    <p>Trip seats filled:</p>
+    <meter min="0" max="40" value="28">28 out of 40</meter>
+    28 / 40 seats
+</section>
+
+
+<!-- Video Section -->
+<section id="video">
+    <h2>Explore Terengganu</h2>
+
+    <figure>
+        <video controls preload="auto" width="500">
+            <source src="terengganu.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+
+        <figcaption class="caption">
+            Discover the beautiful places in Terengganu.
+        </figcaption>
+    </figure>
+</section>
+
+<!-- Trip Section -->
+<section id="trip">
+    <h2>Plan Your Trip</h2>
+
+    <form class="trip-form">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <p>Traveller Type:</p>
+
+        <input type="radio" name="traveller" value="Student">
+        Student
+
+        <input type="radio" name="traveller" value="Staff">
+        Staff
+
+        <input type="radio" name="traveller" value="Public">
+        Public
+
+        <p>Interests:</p>
+
+        <input type="checkbox" name="interest" value="Islands">
+        Islands
+
+        <input type="checkbox" name="interest" value="Food">
+        Food
+
+        <input type="checkbox" name="interest" value="Culture">
+        Culture
+
+        <input type="checkbox" name="interest" value="Nature">
+        Nature
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</section>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy; 2026 Visit Terengganu. All Rights Reserved.</p>
+
+    <address>
+        Contact us:
+        <a href="mailto:visittrengganu@gmail.com">
+            visittrengganu@gmail.com
+        </a>
+    </address>
+</footer>
+
+
+
+
+
+</body>
+</html>
