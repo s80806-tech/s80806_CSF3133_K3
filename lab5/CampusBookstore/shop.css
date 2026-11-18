@@ -1,0 +1,110 @@
+
+
+/* General styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-image: url("paper.gif");
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+
+/* Header */
+header {
+    background-image: url("books.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 200px;
+    color: white;
+    text-align: center;
+    padding: 80px 30px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #2C2C2C;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+}
+
+nav li a:hover {
+    background-color: #555;
+}
+
+nav li a.active {
+    background-color: #1B4F72;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+}
+
+/* Product table */
+#products {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#products th,
+#products td {
+    border: 1px solid #999;
+    padding: 12px;
+}
+
+#products th {
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #1B4F72;
+    color: white;
+}
+
+#products tr:nth-child(even) {
+    background-color: #EAEAEA;
+}
+
+#products tr:hover {
+    background-color: #FDEBD0;
+}
+
+/* Price alignment */
+.price {
+    text-align: right;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #2C2C2C;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+header {
+    background-color: red;
+    background-image: url("books.gif");
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+}
