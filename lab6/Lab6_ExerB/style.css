@@ -1,0 +1,93 @@
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading Styling */
+h2 {
+    color: #333366;
+}
+
+/* Form Styling */
+form {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+}
+
+/* Label Styling */
+label {
+    display: inline-block;
+    width: 130px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Input Styling */
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button Styling */
+button {
+    padding: 10px 20px;
+    background-color: #333366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: #555599;
+}
+
+/* Result Styling */
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Date and Time Styling */
+#checkTime {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Grade Table Styling */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 20px auto;
+    background-color: white;
+}
+
+/* Table Borders and Padding */
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+/* Table Header Styling */
+th {
+    background-color: #333366;
+    color: white;
+}
+
+/* Table Data Styling */
+td {
+    text-align: center;
+}
