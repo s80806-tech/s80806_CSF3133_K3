@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Malaysia - Travel Blog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>Explore</h2>
+        <a href="#home">Home</a>
+        <a href="#slideshow">Destinations</a>
+        <a href="#profile">About Me</a>
+        <a href="#progress">Progress</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Explore Malaysia</h1>
+                <p>Discover Beautiful Places and Create Wonderful Memories.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section class="login-section">
+            <div class="login-box">
+                <h2>Join Our Travel Community</h2>
+
+                <form>
+                    <input type="text" placeholder="Enter your name" required>
+                    <input type="email" placeholder="Enter your email" required>
+                    <input type="password" placeholder="Enter your password" required>
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 3. Automatic Slideshow -->
+        <section id="slideshow" class="section">
+            <h2>Popular Destinations</h2>
+
+            <div class="slideshow">
+                <img id="slide-image"
+                     src="images/travel1.jpg"
+                     alt="Beautiful travel destination">
+
+                <div id="slide-caption">Pulau Redang</div>
+            </div>
+        </section>
+
+        <!-- 4. Profile Card -->
+        <section id="profile" class="section">
+            <h2>About Me</h2>
+
+            <div class="profile-card">
+                <img src="images/profile.jpg" alt="Profile picture">
+
+                <h3>Travel Explorer</h3>
+                <p>
+                    Hello! I love travelling and exploring beautiful
+                    places in Malaysia. Join me to discover amazing
+                    destinations and travel experiences.
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/">Instagram</a>
+                    <a href="https://www.facebook.com/">Facebook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Progress Bar -->
+        <section id="progress" class="section">
+            <h2>My Travel Progress</h2>
+
+            <p>Places Explored: 70%</p>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">
+                    70%
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Collapsible Section -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                Why should I visit Malaysia?
+            </button>
+
+            <div class="content">
+                <p>
+                    Malaysia has beautiful islands, beaches,
+                    mountains and delicious local food.
+                </p>
+            </div>
+
+            <button class="collapsible">
+                What are the popular destinations?
+            </button>
+
+            <div class="content">
+                <p>
+                    Popular destinations include Pulau Redang,
+                    Langkawi, Cameron Highlands and Kuala Lumpur.
+                </p>
+            </div>
+
+            <button class="collapsible">
+                What is the best time to travel?
+            </button>
+
+            <div class="content">
+                <p>
+                    The best time depends on the destination
+                    and weather conditions.
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Explore Malaysia Travel Blog</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

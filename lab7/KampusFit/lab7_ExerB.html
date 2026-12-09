@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Student Club</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>KampusFit</h2>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Banner Image with Transparent Text -->
+    <header class="banner">
+        <div class="banner-text">
+            <h1>KampusFit Student Club</h1>
+            <p>Stay Active, Stay Healthy!</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About KampusFit</h2>
+        <p>
+            KampusFit is a student fitness club that encourages
+            students to stay active, healthy and confident.
+            Join us for fun activities, teamwork and fitness challenges.
+        </p>
+    </section>
+
+    <!-- Coach Profile Section -->
+    <section id="coach" class="section">
+        <h2>Meet Our Coach</h2>
+
+        <div class="profile-card">
+            <img src="https://placehold.co/150x150" alt="Coach profile">
+
+            <h3>Alex Morgan</h3>
+            <p>Professional Fitness Coach</p>
+
+            <p>
+                Alex helps students improve their fitness
+                through fun and effective training sessions.
+            </p>
+
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.linkedin.com/">LinkedIn</a>
+            </div>
+
+            <button onclick="window.location.href='mailto:coach@kampusfit.com'">
+                Contact
+            </button>
+        </div>
+    </section>
+
+    <!-- Join Section with Form -->
+    <section id="join" class="join-section">
+        <div class="form-container">
+
+            <h2>Join KampusFit</h2>
+            <p>Complete the form to become our member!</p>
+
+            <!-- Form Progress Bar -->
+            <div class="progress-container">
+                <div id="progress-bar">0%</div>
+            </div>
+
+            <p id="progress-message">0% completed</p>
+
+            <!-- Registration Form -->
+            <form id="join-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="activity">Preferred Activity</label>
+                <select id="activity" name="activity" required>
+                    <option value="">Select Activity</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Gym">Gym Training</option>
+                    <option value="Running">Running</option>
+                    <option value="Zumba">Zumba</option>
+                </select>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+
+</body>
+</html>
